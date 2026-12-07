@@ -19,15 +19,15 @@
   "logo": "https://files.catbox.moe/bkuj17.jpg",
   "success_url": "/",
   "env": {
-    "SESSION": {
+    "SESSION": {XMDIAAAAAAAAA82WWa+iSBTHv0u9alr2xeQmzSag4kUEt8k8lFBCKZtQiNrxu0/Qe7s7me7OnXQ/DE9FUfWv3zl1Fr6AvMA1mqArGH4BZYXPkKBuSK4lAkOgNvs9qkAfRJBAMATz0ZUxR008uB5sNR7TcBnFc6Sm3K0q4M512VZIWTkfrC37Bdz7oGx2KQ5/Iag6zu4mZfwhMq7epmfK3nnS4tn0pHrOql0E9Slsy+n8OsDhC7h3ihBXOI+NMkEZqmA6QVcX4upj+M3UUnvupkgVLYJj3ot6XLkeMecw8idGTwzdMZF3q4FgBtzH8CfS2ZqVXqofpDIQzCajl6ejoFlVftwgMqZeXegnMIMXP3ji1zjOUWRHKCeYXD/sd82aVPR2z7CnYNzO0Ty3hZ3p0UuN7E0zPZ1mOPPFFtpXQ/kYuKk0urPMnSVvSO4NSse8oRnZNKLYh00sQGM7Gr2W6YLW4+/B3eo9Vo7/xe/xDNauYHib03acbdeD3WyFkpBvpJtZrqAbO2Smzdhoya7rj+FLeR37WaRmfihy1KI3H6zs1MvHhN0w8nm75vSsxeIW64nzDR+SpvoVpbrfkf1Ntw+cxLPu+mBDZ5qyEk2Zx3xpWik1PuieP19elpoVLu3WS4JTdSguCb1m/bKCwpiY5iEI7ambTTh+cardtTJ/eVh0RFc7AkP63gcVinFNKkhwkT/mZLkPYHReoLBC5OFe4F3OiZVqR8ZVAsFUfNrhzqtbKeLV63SN2yVMXH7thyv7lXoBfVBWRYjqGkUWrklRXR1U1zBGNRj+9bipzugKZQVBYxyBIWB4QWZ4gaV5hpJY5nOKI9AH+6rIHASGpGpQHzwXKtyIpRVJG9GSynAGK4lydx6sCA5xCXMChgB0+FGF6hrnsVNEnW87xXsfZE8QH2eoJjArwZAWZUEQRJqV7/3fZZMZUWdojjcUnlcVQ9bF/w+byCmSwRs6JyqcqqvSn2LjqN9no1ie0lR+xPGipCiyKvP/HzaNoWRGUllB1zVNFmjpD8Ubz97/7oMcXcizhnWZJ9FsH+xxVZMgb8q0gNF7hfv6FYZh0eRkcc1DrRugCgzpb9OIEJzHdWdvk8MqTPAZaQkkNRjuYVqjr+mOKhS9W/rWwrQnuc4ZMyfwpqCj74SejhAFSeJYUaK4Ic18rj+1nSosy085IqAPctgtBguYRxUE/Yf9//Jzt/PNMW/AnX6ECMRp3XWV6W0d9zam4R4II8emqbSxosUK+Gbge9l8liWD2iLheC5LcqSywcm24dT3EpXl57dxG0bUytYO6rw2db99+YEIGIJ8nckxMdJZL4va0W6vqJx73dT8Bbl1Ihcie/IGShIajAXV8WXmh3QsDbbNUjFCxwzb3BL1y1GUj+w4kTHOx01ABary0p0WoTMO0feHTcrzsadl1tZh2mNwC6q8oKisrhNmbbnzpVkKsaBdROvi6ZsQue4yuZh7CpuF/irY/NaR9ofFXju/nnihnkhYyDSSvRf0R0NJ3xo5fiu1+PG6x+jRF9/u6CeX8g7chRp173+3963D/qxLeTNz3ZRTAe62s/FZwJqJKWozj3qBcw0tKxphpWiDqRpTErh3QV+mkOyLKgNDUGc7DPqgKpoubu18X/zqp0OJbbuNR525KayJ8i0XflQ0xecqtypKC9YJGAK/sau2i+urUpYLAsl7agGle153B3D/B+6UjVuCCgAA
       "description": "Add your session id here",
       "required": true
     },
-    "OWNER_NUMBER": {
+    "OWNER_NUMBER": {27688437804
       "description": "Put any phone numbers you want to be bot owner without + or spaces. Ex: 2547123456797",
       "required": true
     },
-    "DEVICE_MODE": {
+    "DEVICE_MODE": {iOS
       "description": "Device mode: iPhone (plain text) or Android (full features with buttons)",
       "value": "Android",
       "required": true
